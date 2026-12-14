@@ -1,0 +1,22 @@
+# de.gefyra.uebungen#0.1.0: Dies ist mein Übungs-IG(de)
+
+## Pages
+
+* [Home](index.md)
+* [Downloads](downloads.md)
+* [Changelog](changelog.md)
+* [Artefaktübersicht](artifacts.md)
+
+## Resources
+
+### Complex-type Profiles
+
+* [Meine Adress-Profil](StructureDefinition-MeineAdresse.md)
+
+### Resource Profiles
+
+* [Mein Patienten-Profil](StructureDefinition-MeinPatientenProfil.md)
+
+### ImplementationGuides
+
+* [Dies ist mein Übungs-IG](ImplementationGuide-de.gefyra.uebungen.md)

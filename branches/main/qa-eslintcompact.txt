@@ -1,0 +1,22 @@
+UebungsIG
+=========================================
+
+Generic: line 0, col 0, Warning - The IG's repository has a script or program in sub-folders: scripts/gh-pages.sh. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository (SECURITY)
+Generic: line 0, col 0, Warning - The IG's repository has 8 scripts or programs in its root folder (/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh. These are accepted for this IG, as you said (-allow-committed-scripts): recorded in /root/.fhir/fhir-settings.json, so you won't be asked again for this IG. Their content hasn't been checked. Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here (SECURITY)
+Generic: line 0, col 0, Error - The link '../definitions.json.zip' for "JSON" cannot be resolved (NOTFOUND)
+Generic: line 0, col 0, Error - The link '../definitions.xml.zip' for "XML" cannot be resolved (NOTFOUND)
+Generic: line 0, col 0, Error - The link '../examples.json.zip' for "JSON" cannot be resolved (NOTFOUND)
+Generic: line 0, col 0, Error - The link '../examples.xml.zip' for "XML" cannot be resolved (NOTFOUND)
+Generic: line 0, col 0, Warning - The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide (NOTFOUND)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/ImplementationGuide-de.gefyra.uebungen.json: line 1, col 80, Warning - Code in der Erweiterung gefunden, jedoch: Resolved system urn:ietf:bcp:47, but the definition is only a fragment, so the code has not been validated (EXCEPTION)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/ImplementationGuide-de.gefyra.uebungen.json: line 1, col 2171, Warning - Canonical URL 'http://fhir.org/packages/ufp.core/ImplementationGuide/ufp.core' kann nicht aufgelöst werden (INVALID)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/ImplementationGuide-de.gefyra.uebungen.json: line 1, col 2213, Warning - The canonical URL http://fhir.org/packages/ufp.core/ImplementationGuide/ufp.core doesn't point to an actual ImplementationGuide resource (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/ImplementationGuide-de.gefyra.uebungen.json: line 0, col 0, Info - The resource ImplementationGuide/de.gefyra.uebungen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/StructureDefinition-MeinPatientenProfil.json: line 1, col 27083, Info - The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead' (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/StructureDefinition-MeinPatientenProfil.json: line 0, col 0, Info - The resource StructureDefinition/MeinPatientenProfil could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/StructureDefinition-MeinPatientenProfil.json: line 0, col 0, Warning - The Implementation Guide contains no examples for this profile (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/StructureDefinition-MeineAdresse.json: line 0, col 0, Info - The resource StructureDefinition/MeineAdresse could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
+/__w/FhirSpezifiziererWorkshopKoeln/FhirSpezifiziererWorkshopKoeln/fsh-generated/resources/StructureDefinition-MeineAdresse.json: line 0, col 0, Warning - The Implementation Guide contains no examples for this data type profile (BUSINESSRULE)
+
+err = 0, warn = 8, info = 4, broken links = 4
+IG Publisher Version: 3.0.11

@@ -1,0 +1,219 @@
+{
+  "date" : "Mon, 14 Dec, 2026 11:44:06 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-de.gefyra.uebungen.json",
+    "size" : 2237,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 35,
+      "length" : 12
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 36,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 72
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 3407
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 79
+    },
+    {
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 100
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 51,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-MeinPatientenProfil.json",
+    "size" : 1750,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 35,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 35,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 35,
+      "length" : 74
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 36,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 108
+    },
+    {
+      "activity" : "validate",
+      "start" : 36,
+      "length" : 1064
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 127
+    },
+    {
+      "activity" : "generate2",
+      "start" : 44,
+      "length" : 1603
+    },
+    {
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 649
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 51,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 55,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-MeineAdresse.json",
+    "size" : 1044,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 35,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 35,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 35,
+      "length" : 17
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 91
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 41,
+      "length" : 46
+    },
+    {
+      "activity" : "generate2",
+      "start" : 45,
+      "length" : 285
+    },
+    {
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 93
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 51,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 121,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1107
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 113,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changelog.md",
+    "size" : 24,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 708
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 46,
+      "length" : 1
+    }]
+  }]
+}

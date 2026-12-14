@@ -1,0 +1,21 @@
+[{
+  "id" : "de.gefyra.uebungen",
+  "type" : "ImplementationGuide",
+  "url" : "http://gefyra.de/fhir/uebungen/ImplementationGuide/de.gefyra.uebungen",
+  "version" : "0.1.0",
+  "name" : "UebungsIG"
+},
+{
+  "id" : "MeinPatientenProfil",
+  "type" : "StructureDefinition",
+  "url" : "http://gefyra.de/fhir/uebungen/StructureDefinition/MeinPatientenProfil",
+  "version" : "0.1.0",
+  "name" : "MeinPatientenProfil"
+},
+{
+  "id" : "MeineAdresse",
+  "type" : "StructureDefinition",
+  "url" : "http://gefyra.de/fhir/uebungen/StructureDefinition/MeineAdresse",
+  "version" : "0.1.0",
+  "name" : "MeineAdresse"
+}]
